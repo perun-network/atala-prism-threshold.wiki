@@ -33,3 +33,16 @@ Our implementation is a mix of both options with the initial step of building an
 - "Malicious" vs "Dishonest" Majority refers to whether the scheme assumes some parties may try to actively subvert the protocol (malicious) or just act in their own interest (dishonest).
 - References can be found in the accompany report.
 ---
+
+## Our Choice: 
+We decide to build upon the threshold ECDSA scheme proposed by Canetti et al.
+[CMP20]. Concretely, their scheme only requires 4 communication rounds, while only the last one is
+online. Due to this fact, the first 3 rounds can be executed independently from a concrete signature
+request in a dedicated preprocessing phase. Furthermore, their scheme requires no complex or novel
+cryptographic building blocks like PCGs or OTs and instead only relies on Paillier encryption with
+zero-knowledge (range) proofs. The Paillier encryption scheme is used as a commitment scheme
+that provides perfect binding and computationally hiding and is used in the proof to extract the
+adversaries’ secrets. Since their scheme supports proactive key refreshing to ensure security against
+adaptive corruption in addition to providing malicious security, this scheme is further suitable for
+our application. Also, there already exists publicly available implementations of this scheme that
+can be used as a reference for our integration task.
