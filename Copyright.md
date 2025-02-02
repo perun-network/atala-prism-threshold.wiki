@@ -12,4 +12,4 @@ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the License for the specific language governing permissions and
 limitations under the License.
 
-Use of the source code is governed by the Apache 2.0 license that can be found in the [LICENSE](LICENSE) file.
+Use of the source code is governed by the Apache 2.0 license that can be found in the [LICENSE](https://github.com/user-attachments/files/18631602/LICENSE.txt) file.
