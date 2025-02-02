@@ -1,4 +1,4 @@
-[Home](Home)
+[Home](Atala Prism Threshold)
 
 ## Documentation
 - [Architecture](Architecture)
