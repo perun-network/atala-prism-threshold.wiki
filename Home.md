@@ -14,8 +14,13 @@ The Atala PRISM SSI identity wallet faces significant challenges in recovery, pa
 - Provide **preprocessing-based signing** with minimal interaction rounds.
 - Enable integration with **Apollo's crypto services**.
 
-## Scope & Use Cases
-- [Define project scope]
-- Potential use cases:
-  - [Use case 1]
+## Scope
+The scope of this project focuses on threshold signature schemes, particularly for **ECDSA**, in order to enable distributed credential issuance to improve the security of Atala PRISM.
+
+Consequently, this approach will harden attacks against high-value issuers but also reduce the risk
+of accidental key leaks or (temporary) outages.
+
+## Potential use case
+Credential Issuance and Verification:
+  
   - [Use case 2]
