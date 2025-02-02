@@ -24,6 +24,6 @@
 - [Limitations](Limitations)
 - [Milestone Submissions](Milestone-Submissions)
   - [Milestone 1](Milestone-Submissions#milestone-1)
-  - [Milestone 2](Milestone-Submissions#milestone-2)
+  - [Milestone 2](Demo-‐-Milestone-2)
   - [Milestone 3](Demo-‐-Milestone-3)
 - [Copyright](Copyright)
