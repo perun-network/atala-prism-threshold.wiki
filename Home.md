@@ -1,6 +1,4 @@
-Welcome to the atala-prism-threshold wiki!
-
-# Home
+# Atala Prism Threshold
 
 ## Project Overview
 This project aims to [brief description]. It is designed to [goals and objectives].
