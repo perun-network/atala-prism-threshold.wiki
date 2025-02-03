@@ -1,5 +1,3 @@
-# [Project Plan: Canetti ECDSA Threshold for Apollo](https://github.com/user-attachments/files/17507915/Cardano_Threshold_Wallet_Project_Plan.pdf)
-
 ## **Timeline & Milestones**  
 
 ### **Phase 1: Research & Planning (Mar 2024 – Jun 2024)**  
@@ -41,3 +39,5 @@
 ## **Tracking & Updates**  
 - Progress tracked via **GitHub Issues & Project Board**  
 - Key updates provided in the **Discussion & Wiki sections** 
+
+[Detailed Project Plan: Canetti ECDSA Threshold for Apollo](https://github.com/user-attachments/files/17507915/Cardano_Threshold_Wallet_Project_Plan.pdf)
