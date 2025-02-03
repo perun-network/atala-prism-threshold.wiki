@@ -1,6 +1,6 @@
 # [Milestone Submissions](https://milestones.projectcatalyst.io/projects/1100119/milestones)
 
-## [Milestone 1: Research on thresholdizing Signature Schemes and developing a Security Proof] (milestone-1-‐-Threshold-ECDSA-Signatures-for-Atala-PRISM-Report)
+## Milestone 1: Research on thresholdizing Signature Schemes and developing a Security Proof
 A detailed report including :
 
 - Literature Review: Survey existing literature on threshold signature schemes to understand the current state of the art.
@@ -13,17 +13,23 @@ A detailed report including :
 
 - A comprehensive security proof to validate the robustness of the chosen scheme.
 
+**Submission**: [Milestone 1: Report](Milestone-1-‐-Threshold-ECDSA-Signatures-for-Atala-PRISM-Report)
+
 ## Milestone 2: Implementing Thresholdized Signature Schemes
 Implementation including the necessary cryptographic operations excluding test and documentation in particular:
 
 - Development Planning: Create a detailed implementation plan, including the necessary cryptographic operations.
 - Coding and Integration: Code to integrate the threshold signature scheme into Apollo.
 
+**Submission**: [Milestone 2: Demo Video](Milestone-2-‐-Demo-Video)
+
 ## Milestone 3: Quality Assurance of fully functional scheme 
 Testplan and testreports to ensure the scheme's functionality and security within Apollo: 
 
 - Test plan should encompass all functionalities and security aspects of the scheme within the Apollo system, including but not limited to cryptographic operations, data handling, access control, and error handling.
 - Test reports should provide a detailed summary of testing activities conducted, including the scope of testing, methodologies employed, and the overall approach followed. They should document test results comprehensively, including both positive and negative outcomes.
+
+**Submission**: [Milestone 3: Demo Video](Milestone-3-‐-Demo-Video)
 
 ## Milestone 4: Documentation of implementation and usage guidelines
 Comprehensive documentation detailing the implementation process and usage guidelines:
