@@ -12,7 +12,10 @@
    * Advantages: Unified cryptographic operations, less overhead when switching between schemes.
    * Challenges: Higher risk of introducing bugs or breaking existing implementations using Apollo.
 
-Our implementation is a mix of both options with the initial step of building an external library and later integrate this into a fork of Apollo. We believes this helps utilize the advantages and leverage the disadvantages of both options.  
+Our implementation is a mix of both options with the initial step of building an external library and later integrate this into a fork of Apollo. We believes this helps utilize the advantages and leverage the disadvantages of both options.
+
+### Algorithm Decision
+We choose the threshold ECDSA scheme by **Canetti et al. [CMP20]** due to its efficiency and security. It requires only **4 communication rounds**, with just the last one being online, allowing **the first 3 rounds to be preprocessed independently**. The scheme relies solely on **Paillier encryption with zero-knowledge proofs**, avoiding complex cryptographic primitives like PCGs or OTs. It also supports **proactive key refreshing** for resilience against adaptive corruption and provides **malicious security**, making it well-suited for our use case. Additionally, existing **public implementations** offer valuable references for integration.  
 
 ![Architecture Diagram](https://github.com/user/repo/blob/main/docs/architecture.png?raw=true)
 
