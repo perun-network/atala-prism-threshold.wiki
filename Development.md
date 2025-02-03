@@ -22,7 +22,6 @@ Reference: [Milestone 1 Report](Milestone-1-‐-Threshold-ECDSA-Signatures-for-A
 ## Architecture
 ![Architecture Diagram](https://github.com/user/repo/blob/main/docs/architecture.png?raw=true)
 
-## Code Structure
 The project is structured into several packages:
 
 - **`ecdsa`**: Core ECDSA functionalities and mathematical operations.
@@ -35,3 +34,26 @@ The project is structured into several packages:
   - **`aux`**: 3-round key refresh/auxiliary-info protocol.
   - **`presign`**: 3-round presigning protocol.
 - **`zero_knowledge`**: Zero-knowledge proof implementations.
+
+## Code Structure
+- **`src`**: Contains all source code.
+  - **`main`**: Contains main functionality.
+    - **`ecdsa`**: Core functionalities.
+    - **`precomp`**: Centralized key generation and precomputation.
+    - **`math`**: Mathematical operations and utilities.
+    - **`paillier`**: Paillier cryptosystem implementation.
+    - **`pedersen`**: Pedersen commitment management.
+    - **`sign`**: Signing process management.
+      - **`keygen`**: Keygen process management.
+      - **`aux`**: Aux-Info process management.
+      - **`presign`**: Presigning process management. 
+    - **`zero_knowledge`**: Zero-knowledge proof implementations.
+    
+  - **`test`**: Contains functionality test.
+    - **`ecdsa`**: Contains unit test for the Secp256k1 ECDSA signatures. 
+    - **`math`**: Contains unit test for the `math` classes.
+    - **`paillier`**: Contains unit test for the Paillier encryption scheme.
+    - **`precomp`**: Contains unit test for the `precomputation` classes.
+    - **`sign`**: Contains unit test for the signing of Threshold ECDSA.
+    - **`zk`**: Contains unit test for zero-knowledge implementations.
+
