@@ -2,9 +2,6 @@
 
 ## Table of Contents
 - [Home](Home)
-- [Project Overview](Project-Overview)
-  - [Goals and Objectives](Project-Overview#goals-and-objectives)
-  - [Scope](Project-Overview#scope)
 - [Architecture](Architecture)
   - [System Design](Architecture#system-design)
   - [Code Structure](Architecture#code-structure)
