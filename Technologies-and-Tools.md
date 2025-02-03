@@ -8,7 +8,7 @@
 | **Testing & Coverage** | JUnit 5, JaCoCo 0.8.10 |
 | **Logging** | Kotlin Logging |
 | **Version Control** | Git, GitHub |
-| **Development Environment** | JDK 11+, Kotlin JVM Toolchain 11 |
+| **Development Environment** | JDK 11+, Kotlin JVM Toolchain 11, IntelliJ IDEA |
 
 ## Programming Languages
 - **Kotlin 2.0.0** - Primary language for implementation.
