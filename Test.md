@@ -1,3 +1,6 @@
+[![Test Coverage](https://github.com/perun-network/atala-prism-threshold/blob/gh-pages/badges/jacoco.svg?raw=true)](https://perun-network.github.io/atala-prism-threshold/)
+[![CI](https://github.com/perun-network/atala-prism-threshold/actions/workflows/ci_cd.yml/badge.svg)](https://github.com/perun-network/atala-prism-threshold/actions/workflows/ci_cd.yml)
+
 ## Coverage Standards:
    - Instruction coverage: **90%** or higher.
    - Branches coverage: **80%** or higher
