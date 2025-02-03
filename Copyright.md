@@ -1,5 +1,6 @@
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
-Copyright 2024 PolyCrypt GmbH. 
+
+**Copyright 2024 PolyCrypt GmbH.**
 
 ```
 Licensed under the Apache License, Version 2.0 (the "License");
