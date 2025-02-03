@@ -1,3 +1,8 @@
+## Coverage Standards:
+   - Instruction coverage: 90% or higher.
+   - Branches coverage: 80% or higher
+   - Critical areas must be thoroughly covered.
+
 
 ## Testing Frameworks and Tools
 - **Framework**: The project uses [JUnit 5](https://junit.org/junit5/) for unit and integration testing.
@@ -32,10 +37,5 @@ The project uses [JaCoCo](https://www.eclemma.org/jacoco/) to measure test cover
     ```
    or online at 
 [Test Report](https://perun-network.github.io/ecdsa-threshold/)
-
-3. Coverage Standards:
-   - Instruction coverage: 90% or higher.
-   - Branches coverage: 80% or higher
-   - Critical areas must be thoroughly covered.
-
+ 
 
