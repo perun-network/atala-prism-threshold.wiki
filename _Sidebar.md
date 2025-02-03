@@ -2,9 +2,10 @@
 
 ## Table of Contents
 - [Home](Home)
-- [Architecture](Architecture)
-  - [System Design](Architecture#system-design)
-  - [Code Structure](Architecture#code-structure)
+- [Development](Development)
+  - [System Design](Development#system-design)
+  - [Architecture](Development#architecture)
+  - [Code Structure](Development#code-structure)
 - [Project Plan](Project-Plan)
 - [Technologies and Tools](Technologies-and-Tools)
   - [Programming Languages](Technologies-and-Tools#programming-languages)
