@@ -27,14 +27,14 @@
   - Test report assembly (Nov 5 – Nov 12)  
 - 📌 **M3: Quality Assurance Completed** (Nov 12)  
 
-### **Phase 4: Documentation & Finalization (Nov 2024 – Jan 2025)**  
-- 📖 **Documentation & Guidelines** (Nov 13 – Dec 12)  
-- 📌 **M4: Documentation Finalized** (Dec 12)  
-- 📱 **Demo Application Development** (Dec 12 – Jan 12)  
-- 🎬 **Project Closure & Final Demo** (Dec 12 – Jan 10)  
-  - Project video creation (Dec 12 – Jan 10)  
-  - Final project report (Dec 10)  
-- 📌 **MFinal: Demo for Issuing a Residence Permit** (Jan 12)  
+### **Phase 4: Documentation (Dec 2024 – Feb 2025)**  
+- 📖 **Documentation & Guidelines** (Dec 13 – Jan 15)  
+- 📌 **M4: Documentation Finalized** (Feb 10)
+
+### **Phase 5: Finalization** (Feb 2025 - Mar 2025)  
+- 📱 **Demo Application Development** (Feb 12 – Mar 12)  
+- 🎬 **Project Closure & Final Demo** (Mar 12 – Mar 31)  
+- 📌 **MFinal: Demo for Issuing a Residence Permit** (Mar 31)  
 
 ## **Tracking & Updates**  
 - Progress tracked via **GitHub Issues & Project Board**  
