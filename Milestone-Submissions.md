@@ -1,6 +1,6 @@
 # [Milestone Submissions](https://milestones.projectcatalyst.io/projects/1100119/milestones)
 
-## Milestone 1: Research on thresholdizing Signature Schemes and developing a Security Proof
+## [Milestone 1: Research on thresholdizing Signature Schemes and developing a Security Proof] (milestone-1-‐-Threshold-ECDSA-Signatures-for-Atala-PRISM-Report)
 A detailed report including :
 
 - Literature Review: Survey existing literature on threshold signature schemes to understand the current state of the art.
