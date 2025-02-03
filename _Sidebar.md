@@ -23,7 +23,7 @@
   - [Test Coverage Report](Test#test-coverage-report)
 - [Limitations](Limitations)
 - [Milestone Submissions](Milestone-Submissions)
-  - [Milestone 1](Project-Plan-‐-Milestone-1)
+  - [Milestone 1](Milestone-1-‐-Threshold-ECDSA-Signatures-for-Atala-PRISM-Report)
   - [Milestone 2](Demo-‐-Milestone-2)
   - [Milestone 3](Demo-‐-Milestone-3)
 - [Copyright](Copyright)
