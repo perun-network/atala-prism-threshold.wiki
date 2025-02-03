@@ -21,6 +21,7 @@
 - [Usage](Usage)
   - [Running the Application](Usage#running-the-application)
 - [Test](Test)
+  - [Coverage Standards](Test#coverage-standards)
   - [Running Tests](Test#running-tests)
   - [Test Coverage Report](Test#test-coverage-report)
 - [Limitations](Limitations)
