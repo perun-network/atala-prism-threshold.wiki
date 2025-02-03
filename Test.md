@@ -1,6 +1,6 @@
 ## Coverage Standards:
-   - Instruction coverage: 90% or higher.
-   - Branches coverage: 80% or higher
+   - Instruction coverage: **90%** or higher.
+   - Branches coverage: **80%** or higher
    - Critical areas must be thoroughly covered.
 
 
