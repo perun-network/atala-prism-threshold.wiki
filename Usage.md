@@ -1,11 +1,8 @@
-# Usage
-
 ## Running the Application
-```sh
-python app.py
+Run the application using:
+```bash
+./gradlew run
 ```
+Modify the `message` variable to sign different messages.
 
-## API Example
-```sh
-curl -X GET https://api.example.com/resource
-```
+---
