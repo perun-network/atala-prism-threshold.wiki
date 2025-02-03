@@ -22,7 +22,7 @@ Reference: [Milestone 1 Report](Milestone-1-‐-Threshold-ECDSA-Signatures-for-A
 ## Architecture
 ![Architecture Diagram](https://github.com/user/repo/blob/main/docs/architecture.png?raw=true)
 
-## Components & Interactions
+## Code Structure
 The project is structured into several packages:
 
 - **`ecdsa`**: Core ECDSA functionalities and mathematical operations.
