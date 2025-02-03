@@ -20,7 +20,13 @@ The scope of this project focuses on threshold signature schemes, particularly f
 Consequently, this approach will harden attacks against high-value issuers but also reduce the risk
 of accidental key leaks or (temporary) outages.
 
-## Potential use case
-Credential Issuance and Verification:
-  
-  - [Use case 2]
+## Potential use case: Credential Issuance and Verification:
+1. Issuance: A group of trusted entities (e.g., government agencies, universities, or banks) collaboratively sign verifiable credentials without reconstructing the full private key. A predefined threshold of participants must cooperate to generate a valid signature.
+
+2. Storage: The user receives the signed credential in their digital wallet, ensuring self-sovereign control.
+
+3. Verification: When presenting credentials (e.g., to an employer or service provider), verifiers authenticate them using standard ECDSA verification without requiring changes to their systems.
+
+4. Security & Resilience: The distributed signing process prevents single points of failure, mitigating cyber threats and ensuring continued credential issuance even if some issuers are compromised.
+
+5. Applications: Government-issued IDs, academic certifications, and financial or healthcare credentials requiring high trust and long-term verifiability.
