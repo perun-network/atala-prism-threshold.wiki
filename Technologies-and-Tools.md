@@ -34,5 +34,6 @@
 - **GitHub** - Hosting repository and collaboration.
 
 ## Development Environment
+- **IntelliJ IDEA 2024** - Main environment for development and testing.
 - **JDK 11+** - Java Development Kit for Kotlin.
 - **Kotlin JVM Toolchain 11** - Configured in Gradle for consistent builds.
