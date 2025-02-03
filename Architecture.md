@@ -1,4 +1,19 @@
 ## System Design
+
+### Architectural Decisions
+
+* **Option 1: Extend Apollo Library with New Modules**
+   * Description: Add a separate module for threshold ECDSA inside Apollo, making it an extension to the already existing cryptographic operations. Cloud agents can call this module when required.
+   * Advantages: Separation of concerns; minimal disruption to existing components.
+   * Challenges: Integration testing for seamless compatibility with ECDSA in Apollo.
+
+* **Option 2: Fork Apollo and Implement the Scheme in Core**
+   * Description: Implement the threshold ECDSA functionality directly into the core of Apollo, replacing some existing ECDSA methods.
+   * Advantages: Unified cryptographic operations, less overhead when switching between schemes.
+   * Challenges: Higher risk of introducing bugs or breaking existing implementations using Apollo.
+
+Our implementation is a mix of both options with the initial step of building an external library and later integrate this into a fork of Apollo. We believes this helps utilize the advantages and leverage the disadvantages of both options.  
+
 ![Architecture Diagram](https://github.com/user/repo/blob/main/docs/architecture.png?raw=true)
 
 ## Components & Interactions
