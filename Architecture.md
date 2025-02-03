@@ -1,6 +1,3 @@
-
-# Architecture
-
 ## System Design
 ![Architecture Diagram](https://github.com/user/repo/blob/main/docs/architecture.png?raw=true)
 
