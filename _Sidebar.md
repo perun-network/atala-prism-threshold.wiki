@@ -19,6 +19,7 @@
   - [Installation Steps](Setup-and-Installation#installation-steps)
 - [Usage](Usage)
   - [Running the Application](Usage#running-the-application)
+  - [Using the Library in Other Project](Usage#using-the-library-in-other-project)
 - [Test](Test)
   - [Coverage Standards](Test#coverage-standards)
   - [Running Tests](Test#running-tests)
