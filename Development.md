@@ -1,18 +1,35 @@
 ## System Design
+### Design Decision: Extend Apollo Library with New Modules
+#### Chosen Option: **Option 1: Extend Apollo Library with New Modules**
 
-### Architectural Decisions
+##### Description:
+We have decided to extend the Apollo Library by adding a separate module for threshold ECDSA, integrating it as an extension to the existing cryptographic operations within Apollo. Cloud agents can invoke this new module when necessary, without altering the core functionality of Apollo.
 
-* **Option 1: Extend Apollo Library with New Modules**
-   * Description: Add a separate module for threshold ECDSA inside Apollo, making it an extension to the already existing cryptographic operations. Cloud agents can call this module when required.
-   * Advantages: Separation of concerns; minimal disruption to existing components.
-   * Challenges: Integration testing for seamless compatibility with ECDSA in Apollo.
+##### Advantages:
+- **Separation of Concerns**: By modularizing the threshold ECDSA functionality, we keep it distinct from the core cryptographic processes in Apollo, which simplifies maintenance and testing.
+- **Minimal Disruption**: This approach minimizes changes to the existing components of Apollo, ensuring that the overall system remains stable and backward compatible.
 
-* **Option 2: Fork Apollo and Implement the Scheme in Core**
-   * Description: Implement the threshold ECDSA functionality directly into the core of Apollo, replacing some existing ECDSA methods.
-   * Advantages: Unified cryptographic operations, less overhead when switching between schemes.
-   * Challenges: Higher risk of introducing bugs or breaking existing implementations using Apollo.
+##### Challenges:
+- **Integration Testing**: While the extension will minimize disruptions, rigorous integration testing is necessary to ensure seamless compatibility between the threshold ECDSA module and existing ECDSA operations within Apollo.
 
-Our implementation is a mix of both options with the initial step of building an external library and later integrate this into a fork of Apollo. We believes this helps utilize the advantages and leverage the disadvantages of both options.
+---
+
+#### Alternative Option: Fork Apollo and Implement the Scheme in Core
+
+##### Description:
+An alternative approach would involve forking Apollo and integrating the threshold ECDSA functionality directly into its core, replacing or modifying the existing ECDSA methods.
+
+##### Advantages:
+- **Unified Cryptographic Operations**: With the threshold ECDSA functionality embedded in the core, switching between schemes would be more streamlined and incur less overhead.
+
+##### Challenges:
+- **Higher Risk**: Integrating the new functionality into the core could potentially introduce bugs or break existing implementations that rely on the current Apollo framework.
+
+---
+
+#### Decision Rationale:
+While Option 2 offers the benefit of unified cryptographic operations, the risks of altering Apollo’s core outweighed the benefits in this case. Therefore, we chose **Option 1**, which allows for the safe extension of Apollo's functionality with minimal disruption to existing systems. This approach gives us the flexibility to ensure proper testing and validation of the new module without the complexity and risk associated with modifying Apollo's core.
+
 
 ### Algorithm Decision
 We choose the threshold ECDSA scheme by **Canetti et al. [CMP20]** due to its efficiency and security. It requires only **4 communication rounds**, with just the last one being online, allowing **the first 3 rounds to be preprocessed independently**. The scheme relies solely on **Paillier encryption with zero-knowledge proofs**, avoiding complex cryptographic primitives like PCGs or OTs. It also supports **proactive key refreshing** for resilience against adaptive corruption and provides **malicious security**, making it well-suited for our use case. Additionally, existing **public implementations** offer valuable references for integration. 
@@ -20,7 +37,7 @@ We choose the threshold ECDSA scheme by **Canetti et al. [CMP20]** due to its ef
 Reference: [Milestone 1 Report](Milestone-1-‐-Threshold-ECDSA-Signatures-for-Atala-PRISM-Report)
 
 ## Architecture
-![Architecture Diagram](https://github.com/user-attachments/assets/f0a39843-7c25-4345-a95b-59210ad461cf)
+![Architecture Diagram](https://github.com/user-attachments/assets/8b9b55a4-240a-4a3a-91e2-d3e72ceea566)
 
 The project is structured into several packages:
 
