@@ -24,6 +24,6 @@
   - [Coverage Standards](Test#coverage-standards)
   - [Running Tests](Test#running-tests)
   - [Test Coverage Report](Test#test-coverage-report)
-- [Limitations](Limitations)
+- [Further Enhancements](Further-Enhancements)
 - [Milestone Submissions](Milestone-Submissions)
 - [Copyright](Copyright)
