@@ -1,5 +1,3 @@
-# Future Enhancements
-
 The project has opportunities for further refinements and optimizations:
 
 - **Optimized Precomputation**: Exploring advanced prime generation techniques to further enhance security and efficiency.
