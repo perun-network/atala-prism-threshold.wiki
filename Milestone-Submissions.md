@@ -39,6 +39,8 @@ Comprehensive documentation detailing the implementation process and usage guide
 - List the technologies, frameworks, libraries, and tools employed in the implementation, along with their rationale for selection.
 - Detail the step-by-step instructions for setting up the development environment, including software installations, configurations, and dependencies.
 
+**Submission**: [Milestone 4: Demo Video](Milestone-4-‐-Demo-Video)
+
 ## Final Milestone: Demo for Issuing a Residence Permit
 A working demo application for issuing a residence permit using the thresholdized signature scheme:
 
