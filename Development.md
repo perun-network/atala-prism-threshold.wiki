@@ -20,7 +20,7 @@ We choose the threshold ECDSA scheme by **Canetti et al. [CMP20]** due to its ef
 Reference: [Milestone 1 Report](Milestone-1-‐-Threshold-ECDSA-Signatures-for-Atala-PRISM-Report)
 
 ## Architecture
-![Architecture Diagram](https://github.com/user/repo/blob/main/docs/architecture.png?raw=true)
+![Architecture Diagram](https://github.com/user-attachments/assets/f0a39843-7c25-4345-a95b-59210ad461cf)
 
 The project is structured into several packages:
 
