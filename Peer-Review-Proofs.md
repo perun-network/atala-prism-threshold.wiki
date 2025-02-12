@@ -1,4 +1,4 @@
-The original implementation and pull-requests are located in our private repository. This is the proof of the CI/CD and peview process.
+The original implementation and pull-requests are located in our private repository. This is the proof of the CI/CD and review process.
 - Base Canetti implementation:
 [Canetti Implementation by NhoxxKienn · Pull Request #2](https://github.com/user-attachments/files/18750411/Canetti.Implementation.by.NhoxxKienn.Pull.Request.2.perun-network_ecdsa-threshold.pdf)
 
