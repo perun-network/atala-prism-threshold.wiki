@@ -15,24 +15,18 @@ repositories {
 }
 
 dependencies {
-    implementation("com.github.perun-network:atala-prism-threshold:1.0-SNAPSHOT")
+    implementation("com.github.perun-network:atala-prism-threshold:v0.1.1")
 }
 ```
 
 ### Example: Using Threshold ECDSA Signing in Another Project
 
 ```kotlin
-import perun_network.ecdsa_threshold.ECDSA
-import perun_network.ecdsa_threshold.KeyShare
+import perun_network.ecdsa_threshold.sign.Signer
 
-fun main() {
-    // Load key shares from distributed key generation
-    val keyShare = KeyShare.load("path/to/keyshare.json")
-
-    // Sign a message
-    val message = "Hello, threshold ECDSA!".toByteArray()
-    val signature = ECDSA.sign(message, keyShare)
-
-    println("Signature: ${signature.toHexString()}")
-}
+class BackendSigner (
+    val name: String,
+    val thresholdSigner : Signer,
+)
 ```
+
