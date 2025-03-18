@@ -50,3 +50,7 @@ A working demo application for issuing a residence permit using the thresholdize
 - A hosted instance of the application is available for everyone to try out. 
 - Project Closeout Report.
 - Project Closeout Video.
+
+**Submission**:
+  - [Milestone 5: Demo Video](Milestone-5-‐-Demo-Video)
+  - [Project Closeout Report](Project-Closeout-Report)
