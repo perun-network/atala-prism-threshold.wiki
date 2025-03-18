@@ -4,6 +4,8 @@ Link to demo application: https://atala-demo.perun.network/
 
 Demo Repo: https://github.com/perun-network/atala-prism-demo
 
+Demo Plan: [Cardano Atala Prism Final Milestone Plan.pdf](https://github.com/user-attachments/files/19317127/Cardano.Atala.Prism.Final.Milestone.Plan.pdf)
+
 
 https://github.com/user-attachments/assets/d6f2c76a-53c3-4514-843d-584af0334294
 
