@@ -24,9 +24,9 @@ Implementation including the necessary cryptographic operations excluding test a
 **Submission**: [Milestone 2: Demo Video](Milestone-2-‐-Demo-Video)
 
 ## Milestone 3: Quality Assurance of fully functional scheme 
-Testplan and testreports to ensure the scheme's functionality and security within Apollo: 
+Testplan and test reports to ensure the scheme's functionality and security within Apollo: 
 
-- Test plan should encompass all functionalities and security aspects of the scheme within the Apollo system, including but not limited to cryptographic operations, data handling, access control, and error handling.
+- The test plan should encompass all functionalities and security aspects of the scheme within the Apollo system, including but not limited to cryptographic operations, data handling, access control, and error handling.
 - Test reports should provide a detailed summary of testing activities conducted, including the scope of testing, methodologies employed, and the overall approach followed. They should document test results comprehensively, including both positive and negative outcomes.
 
 **Submission**: [Milestone 3: Demo Video](Milestone-3-‐-Demo-Video)
