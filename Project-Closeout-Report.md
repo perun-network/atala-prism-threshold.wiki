@@ -9,6 +9,8 @@
 The SSI Threshold Wallets project aimed to develop an identity recovery mechanism for Atala Prism. The final milestone included a demo for issuing residence permits using a thresholdized signature scheme. 
 
 
-[Perun Atala Prism Close Out Report.pdf](https://github.com/user-attachments/files/19445203/Perun.Atala.Prism.Close.Out.Report.pdf)
+Close-out Report: 
+[Perun Atala Prism Close Out Report .pdf](https://github.com/user-attachments/files/19445336/Perun.Atala.Prism.Close.Out.Report.pdf)
+
 
 Close-out Video: https://youtu.be/B4GL4nr39yI 
